@@ -8,7 +8,7 @@ I operate at the intersection of broadcast and IT, and I hold a Cisco CCNA certi
 
 ## Projects
 
-**[RavennaCalc](https://www.ravennacalc.com)** - A browser-based bandwidth calculator for Ravenna/AES67 audio streams. Built to replace a clunky spreadsheet used when planning temporary WAN services for major sports events, where fibre is expensive and over-provisioning costs money. ([source](https://github.com/prattledev/ravennacalc.com))
+**[RAVENNA Bandwidth Calculator](https://ravcalc.matt-thomas.work)** - A browser-based bandwidth calculator for Ravenna/AES67 audio streams. Built to replace a clunky spreadsheet used when planning temporary WAN services for major sports events, where fibre is expensive and over-provisioning costs money. ([source](https://github.com/prattledev/RAVENNA-Bandwidth-Calculator))
 
 **[Comrex Fleet Dashboard](https://github.com/prattledev/comrex-dashboard)** - A lightweight Node.js dashboard for monitoring a fleet of Comrex broadcast audio codecs. Polls the Comrex Switchboard API and presents registration status, connection state, firmware version, and IP address for every unit in a single auto-refreshing view.
 
