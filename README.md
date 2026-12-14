@@ -12,7 +12,7 @@ I operate at the intersection of broadcast and IT, and I hold a Cisco CCNA certi
 
 **[Comrex Fleet Dashboard](https://github.com/prattledev/comrex-dashboard)** - A lightweight Node.js dashboard for monitoring a fleet of Comrex broadcast audio codecs. Polls the Comrex Switchboard API and presents registration status, connection state, firmware version, and IP address for every unit in a single auto-refreshing view.
 
-**[GLITS & BLITS Generator](https://tones.matt-thomas.work)** - A browser-based generator for broadcast-standard test tone sequences. Produces GLITS (the BBC/EBU stereo alignment cycle) and BLITS (the EBU 5.1 surround channel identification sequence) as 24-bit PCM WAV files at 48 kHz, with WAVE_FORMAT_EXTENSIBLE headers and proper stereo/5.1 channel masks. Choose −18 dBFS (EBU R68) or −20 dBFS (SMPTE RP155) alignment level, and a per-channel timing diagram shows exactly what each sequence does. Tones are generated entirely client-side in vanilla JS: no backend, no build step, hosted as a static site. ([source](https://github.com/prattledev/glits-and-blits-gen))
+**[GLITS & BLITS Generator](https://tones.matt-thomas.work)** - A browser-based generator for broadcast-standard test tone sequences. Produces GLITS (the BBC/EBU stereo alignment cycle) and BLITS (the EBU 5.1 surround channel identification sequence) as 24-bit PCM WAV files at 48 kHz, with WAVE_FORMAT_EXTENSIBLE headers and proper stereo/5.1 channel masks. Alignment is fixed at −18 dBFS (EBU R68), and a per-channel timing diagram shows exactly what each sequence does. Tones are generated entirely client-side in vanilla JS: no backend, no build step, hosted as a static site. ([source](https://github.com/prattledev/glits-and-blits-gen))
 
 ---
 
